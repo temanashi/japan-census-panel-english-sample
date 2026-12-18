@@ -1,0 +1,477 @@
+table,column,description,rows,filled,fill_rate_pct
+municipality_panel,area_code,5-digit standard area code (JIS municipality code),1741,1741,100.0
+municipality_panel,area_level,municipality / designated_city_ward / prefecture,1741,1741,100.0
+municipality_panel,prefecture_code,2-digit prefecture code,1741,1741,100.0
+municipality_panel,prefecture_name_en,Prefecture name (English),1741,1741,100.0
+municipality_panel,name_ja,Municipality name (Japanese),1741,1741,100.0
+municipality_panel,name_en,Municipality name (English/romaji),1741,1741,100.0
+municipality_panel,name_en_source,"akiya_product = from Japan Akiya dataset; romaji_transliteration = Hepburn transliteration, not an official English name",1741,1741,100.0
+municipality_panel,population_2025,Population (2025 census),1741,1741,100.0
+municipality_panel,population_male_2025,Population male (2025 census),1741,1741,100.0
+municipality_panel,population_female_2025,Population female (2025 census),1741,1741,100.0
+municipality_panel,households_2025,Households (2025 census),1741,1741,100.0
+municipality_panel,households_general_2025,Households general (2025 census),1741,1741,100.0
+municipality_panel,sex_ratio_2025,Sex ratio (2025 census),1741,1741,100.0
+municipality_panel,population_2020,Population (2020 census),1741,1740,99.94
+municipality_panel,population_male_2020,Population male (2020 census),1741,1740,99.94
+municipality_panel,population_female_2020,Population female (2020 census),1741,1740,99.94
+municipality_panel,households_2020,Households (2020 census),1741,1740,99.94
+municipality_panel,households_general_2020,Households general (2020 census),1741,1740,99.94
+municipality_panel,sex_ratio_2020,Sex ratio (2020 census),1741,1740,99.94
+municipality_panel,population_2015_readjusted,Population 2015 readjusted,1741,1737,99.77
+municipality_panel,households_2015_readjusted,Households 2015 readjusted,1741,1737,99.77
+municipality_panel,population_change_2020_2025_pct,Population change (2020 census) (2025 census) pct,1741,1740,99.94
+municipality_panel,population_change_2015_2020_pct,Population change 2015 (2020 census) pct,1741,1737,99.77
+municipality_panel,population_change_2015_2025_pct,Population change 2015 (2025 census) pct,1741,1737,99.77
+municipality_panel,area_km2_2025,Area km2 (2025 census),1741,1741,100.0
+municipality_panel,population_density_per_km2_2025,Population density per km2 (2025 census),1741,1741,100.0
+municipality_panel,avg_household_size_general_2025,Avg household size general (2025 census),1741,1741,100.0
+municipality_panel,age_0_14_2025,Age 0 14 (2025 census),1741,1741,100.0
+municipality_panel,age_15_64_2025,Age 15 64 (2025 census),1741,1741,100.0
+municipality_panel,age_65_plus_2025,Age 65 plus (2025 census),1741,1741,100.0
+municipality_panel,age_75_plus_2025,Age 75 plus (2025 census),1741,1741,100.0
+municipality_panel,age_unknown_2025,Age unknown (2025 census),1741,1527,87.71
+municipality_panel,share_0_14_pct_2025,Share 0 14 pct (2025 census),1741,1741,100.0
+municipality_panel,share_15_64_pct_2025,Share 15 64 pct (2025 census),1741,1741,100.0
+municipality_panel,share_65_plus_pct_2025,Share 65 plus pct (2025 census),1741,1741,100.0
+municipality_panel,share_75_plus_pct_2025,Share 75 plus pct (2025 census),1741,1741,100.0
+municipality_panel,mean_age_2025,Mean age (2025 census),1741,1741,100.0
+municipality_panel,median_age_2025,Median age (2025 census),1741,1741,100.0
+municipality_panel,old_age_dependency_ratio_2025,Old age dependency ratio (2025 census),1741,1741,100.0
+municipality_panel,age_0_14_2020,Age 0 14 (2020 census),1741,1740,99.94
+municipality_panel,age_15_64_2020,Age 15 64 (2020 census),1741,1740,99.94
+municipality_panel,age_65_plus_2020,Age 65 plus (2020 census),1741,1740,99.94
+municipality_panel,age_75_plus_2020,Age 75 plus (2020 census),1741,1740,99.94
+municipality_panel,age_unknown_2020,Age unknown (2020 census),1741,1510,86.73
+municipality_panel,share_0_14_pct_2020,Share 0 14 pct (2020 census),1741,1740,99.94
+municipality_panel,share_15_64_pct_2020,Share 15 64 pct (2020 census),1741,1740,99.94
+municipality_panel,share_65_plus_pct_2020,Share 65 plus pct (2020 census),1741,1740,99.94
+municipality_panel,share_75_plus_pct_2020,Share 75 plus pct (2020 census),1741,1740,99.94
+municipality_panel,mean_age_2020,Mean age (2020 census),1741,1740,99.94
+municipality_panel,median_age_2020,Median age (2020 census),1741,1740,99.94
+municipality_panel,old_age_dependency_ratio_2020,Old age dependency ratio (2020 census),1741,1740,99.94
+municipality_panel,foreign_population_2025,Foreign population (2025 census),1741,1740,99.94
+municipality_panel,foreign_share_pct_2025,Foreign share pct (2025 census),1741,1740,99.94
+municipality_panel,japanese_population_2025,Japanese population (2025 census),1741,1741,100.0
+municipality_panel,foreign_population_2020,Foreign population (2020 census),1741,1736,99.71
+municipality_panel,foreign_share_pct_2020,Foreign share pct (2020 census),1741,1736,99.71
+municipality_panel,japanese_population_2020,Japanese population (2020 census),1741,1740,99.94
+municipality_panel,nationality_unknown_2025,Nationality unknown (2025 census),1741,1334,76.62
+municipality_panel,foreign_south_korea_north_korea_2025,Foreign south korea north korea (2025 census),1741,1568,90.06
+municipality_panel,foreign_china_2025,Foreign china (2025 census),1741,1645,94.49
+municipality_panel,foreign_philippines_2025,Foreign philippines (2025 census),1741,1637,94.03
+municipality_panel,foreign_thailand_2025,Foreign thailand (2025 census),1741,1307,75.07
+municipality_panel,foreign_indonesia_2025,Foreign indonesia (2025 census),1741,1612,92.59
+municipality_panel,foreign_vietnam_2025,Foreign vietnam (2025 census),1741,1625,93.34
+municipality_panel,foreign_india_2025,Foreign india (2025 census),1741,883,50.72
+municipality_panel,foreign_nepal_2025,Foreign nepal (2025 census),1741,1309,75.19
+municipality_panel,foreign_myanmar_2025,Foreign myanmar (2025 census),1741,1484,85.24
+municipality_panel,foreign_united_states_2025,Foreign united states (2025 census),1741,1519,87.25
+municipality_panel,foreign_brazil_2025,Foreign brazil (2025 census),1741,1128,64.79
+municipality_panel,households_single_person_2025,Households single person (2025 census),1741,1741,100.0
+municipality_panel,households_elderly_single_65plus_2025,Households elderly single 65plus (2025 census),1741,1741,100.0
+municipality_panel,households_elderly_couple_2025,Households elderly couple (2025 census),1741,1741,100.0
+municipality_panel,households_couple_only_2025,Households couple only (2025 census),1741,1741,100.0
+municipality_panel,households_couple_with_children_2025,Households couple with children (2025 census),1741,1741,100.0
+municipality_panel,households_mother_child_u20_2025,Households mother child u20 (2025 census),1741,1735,99.66
+municipality_panel,households_three_generation_2025,Households three generation (2025 census),1741,1736,99.71
+municipality_panel,households_with_child_under_18_2025,Households with child under 18 (2025 census),1741,1741,100.0
+municipality_panel,households_with_child_under_6_2025,Households with child under 6 (2025 census),1741,1741,100.0
+municipality_panel,single_person_share_pct_2025,Single person share pct (2025 census),1741,1741,100.0
+municipality_panel,elderly_single_share_of_single_pct_2025,Elderly single share of single pct (2025 census),1741,1741,100.0
+municipality_panel,households_single_person_2020,Households single person (2020 census),1741,1740,99.94
+municipality_panel,households_elderly_single_65plus_2020,Households elderly single 65plus (2020 census),1741,1740,99.94
+municipality_panel,households_elderly_couple_2020,Households elderly couple (2020 census),1741,0,0.0
+municipality_panel,households_couple_only_2020,Households couple only (2020 census),1741,1740,99.94
+municipality_panel,households_couple_with_children_2020,Households couple with children (2020 census),1741,1740,99.94
+municipality_panel,households_mother_child_u20_2020,Households mother child u20 (2020 census),1741,0,0.0
+municipality_panel,households_three_generation_2020,Households three generation (2020 census),1741,1737,99.77
+municipality_panel,households_with_child_under_18_2020,Households with child under 18 (2020 census),1741,1740,99.94
+municipality_panel,households_with_child_under_6_2020,Households with child under 6 (2020 census),1741,1739,99.89
+municipality_panel,single_person_share_pct_2020,Single person share pct (2020 census),1741,1740,99.94
+municipality_panel,elderly_single_share_of_single_pct_2020,Elderly single share of single pct (2020 census),1741,1740,99.94
+municipality_panel,dwellings_total_2023,Dwellings total (2023 housing and land survey),1741,1059,60.83
+municipality_panel,vacant_dwellings_2023,Vacant dwellings (2023 housing and land survey),1741,1059,60.83
+municipality_panel,vacancy_rate_pct_2023,Vacancy rate pct (2023 housing and land survey),1741,1059,60.83
+municipality_panel,vacant_other_no_use_2023,Vacant other no use (2023 housing and land survey),1741,1059,60.83
+municipality_panel,vacant_for_rent_2023,Vacant for rent (2023 housing and land survey),1741,1057,60.71
+municipality_panel,vacant_for_sale_2023,Vacant for sale (2023 housing and land survey),1741,1007,57.84
+municipality_panel,vacant_second_home_2023,Vacant second home (2023 housing and land survey),1741,967,55.54
+municipality_panel,vacant_dilapidated_2023,Vacant dilapidated (2023 housing and land survey),1741,1056,60.65
+municipality_panel,dilapidated_share_of_vacant_pct,Dilapidated share of vacant pct,1741,1056,60.65
+municipality_panel,vacant_dwellings_2018,Vacant dwellings 2018,1741,1057,60.71
+municipality_panel,michinoeki_station_count,Michinoeki station count,1741,1036,59.51
+municipality_panel,akiya_coverage_flag,"Whether 2023 vacancy columns are published for this area (housing survey publishes municipalities of 15,000+ people)",1741,1741,100.0
+municipality_panel,landprice_official_residential_median_jpy_m2_2026,Landprice official residential median jpy m2 (2026 land price),1741,1375,78.98
+municipality_panel,landprice_official_residential_points_2026,Landprice official residential points (2026 land price),1741,1375,78.98
+municipality_panel,landprice_official_commercial_median_jpy_m2_2026,Landprice official commercial median jpy m2 (2026 land price),1741,1206,69.27
+municipality_panel,landprice_official_commercial_points_2026,Landprice official commercial points (2026 land price),1741,1206,69.27
+municipality_panel,landprice_official_residential_yoy_median_pct_2026,Landprice official residential yoy median pct (2026 land price),1741,1375,78.98
+municipality_panel,landprice_prefectural_residential_median_jpy_m2_2026,Landprice prefectural residential median jpy m2 (2026 land price),1741,1737,99.77
+municipality_panel,landprice_prefectural_residential_points_2026,Landprice prefectural residential points (2026 land price),1741,1737,99.77
+municipality_panel,landprice_prefectural_commercial_median_jpy_m2_2026,Landprice prefectural commercial median jpy m2 (2026 land price),1741,1486,85.35
+municipality_panel,landprice_prefectural_commercial_points_2026,Landprice prefectural commercial points (2026 land price),1741,1486,85.35
+municipality_panel,landprice_prefectural_residential_yoy_median_pct_2026,Landprice prefectural residential yoy median pct (2026 land price),1741,1737,99.77
+municipality_panel,establishments_total_2021,Establishments total (2021 economic census),1741,1741,100.0
+municipality_panel,employees_total_2021,Employees total (2021 economic census),1741,1741,100.0
+municipality_panel,sales_million_jpy_2021,Sales million jpy (2021 economic census),1741,0,0.0
+municipality_panel,establishments_sole_proprietor_2021,Establishments sole proprietor (2021 economic census),1741,1740,99.94
+municipality_panel,establishments_company_2021,Establishments company (2021 economic census),1741,1741,100.0
+municipality_panel,employees_per_1000_population_2021,Employees per 1000 population (2021 economic census),1741,1740,99.94
+municipality_panel,establishments_per_1000_population_2021,Establishments per 1000 population (2021 economic census),1741,1740,99.94
+municipality_panel,establishments_agriculture_forestry_fisheries_2021,Establishments agriculture forestry fisheries (2021 economic census),1741,1699,97.59
+municipality_panel,employees_agriculture_forestry_fisheries_2021,Employees agriculture forestry fisheries (2021 economic census),1741,1699,97.59
+municipality_panel,establishments_mining_quarrying_2021,Establishments mining quarrying (2021 economic census),1741,705,40.49
+municipality_panel,employees_mining_quarrying_2021,Employees mining quarrying (2021 economic census),1741,698,40.09
+municipality_panel,establishments_construction_2021,Establishments construction (2021 economic census),1741,1738,99.83
+municipality_panel,employees_construction_2021,Employees construction (2021 economic census),1741,1738,99.83
+municipality_panel,establishments_manufacturing_2021,Establishments manufacturing (2021 economic census),1741,1738,99.83
+municipality_panel,employees_manufacturing_2021,Employees manufacturing (2021 economic census),1741,1738,99.83
+municipality_panel,establishments_utilities_2021,Establishments utilities (2021 economic census),1741,1318,75.7
+municipality_panel,employees_utilities_2021,Employees utilities (2021 economic census),1741,1306,75.01
+municipality_panel,establishments_information_communications_2021,Establishments information communications (2021 economic census),1741,1390,79.84
+municipality_panel,employees_information_communications_2021,Employees information communications (2021 economic census),1741,1387,79.67
+municipality_panel,establishments_transport_postal_2021,Establishments transport postal (2021 economic census),1741,1706,97.99
+municipality_panel,employees_transport_postal_2021,Employees transport postal (2021 economic census),1741,1706,97.99
+municipality_panel,establishments_wholesale_retail_2021,Establishments wholesale retail (2021 economic census),1741,1740,99.94
+municipality_panel,employees_wholesale_retail_2021,Employees wholesale retail (2021 economic census),1741,1740,99.94
+municipality_panel,establishments_finance_insurance_2021,Establishments finance insurance (2021 economic census),1741,1637,94.03
+municipality_panel,employees_finance_insurance_2021,Employees finance insurance (2021 economic census),1741,1636,93.97
+municipality_panel,establishments_real_estate_rental_2021,Establishments real estate rental (2021 economic census),1741,1665,95.63
+municipality_panel,employees_real_estate_rental_2021,Employees real estate rental (2021 economic census),1741,1662,95.46
+municipality_panel,establishments_professional_technical_2021,Establishments professional technical (2021 economic census),1741,1687,96.9
+municipality_panel,employees_professional_technical_2021,Employees professional technical (2021 economic census),1741,1684,96.73
+municipality_panel,establishments_accommodation_food_2021,Establishments accommodation food (2021 economic census),1741,1739,99.89
+municipality_panel,employees_accommodation_food_2021,Employees accommodation food (2021 economic census),1741,1739,99.89
+municipality_panel,establishments_living_related_amusement_2021,Establishments living related amusement (2021 economic census),1741,1732,99.48
+municipality_panel,employees_living_related_amusement_2021,Employees living related amusement (2021 economic census),1741,1732,99.48
+municipality_panel,establishments_education_2021,Establishments education (2021 economic census),1741,1641,94.26
+municipality_panel,employees_education_2021,Employees education (2021 economic census),1741,1640,94.2
+municipality_panel,establishments_medical_welfare_2021,Establishments medical welfare (2021 economic census),1741,1738,99.83
+municipality_panel,employees_medical_welfare_2021,Employees medical welfare (2021 economic census),1741,1738,99.83
+municipality_panel,establishments_compound_services_2021,Establishments compound services (2021 economic census),1741,1739,99.89
+municipality_panel,employees_compound_services_2021,Employees compound services (2021 economic census),1741,1739,99.89
+municipality_panel,establishments_other_services_2021,Establishments other services (2021 economic census),1741,1734,99.6
+municipality_panel,employees_other_services_2021,Employees other services (2021 economic census),1741,1734,99.6
+designated_city_ward_panel,area_code,5-digit standard area code (JIS municipality code),171,171,100.0
+designated_city_ward_panel,area_level,municipality / designated_city_ward / prefecture,171,171,100.0
+designated_city_ward_panel,prefecture_code,2-digit prefecture code,171,171,100.0
+designated_city_ward_panel,prefecture_name_en,Prefecture name (English),171,171,100.0
+designated_city_ward_panel,name_ja,Municipality name (Japanese),171,171,100.0
+designated_city_ward_panel,name_en,Municipality name (English/romaji),171,171,100.0
+designated_city_ward_panel,name_en_source,"akiya_product = from Japan Akiya dataset; romaji_transliteration = Hepburn transliteration, not an official English name",171,171,100.0
+designated_city_ward_panel,population_2025,Population (2025 census),171,171,100.0
+designated_city_ward_panel,population_male_2025,Population male (2025 census),171,171,100.0
+designated_city_ward_panel,population_female_2025,Population female (2025 census),171,171,100.0
+designated_city_ward_panel,households_2025,Households (2025 census),171,171,100.0
+designated_city_ward_panel,households_general_2025,Households general (2025 census),171,171,100.0
+designated_city_ward_panel,sex_ratio_2025,Sex ratio (2025 census),171,171,100.0
+designated_city_ward_panel,population_2020,Population (2020 census),171,168,98.25
+designated_city_ward_panel,population_male_2020,Population male (2020 census),171,168,98.25
+designated_city_ward_panel,population_female_2020,Population female (2020 census),171,168,98.25
+designated_city_ward_panel,households_2020,Households (2020 census),171,168,98.25
+designated_city_ward_panel,households_general_2020,Households general (2020 census),171,168,98.25
+designated_city_ward_panel,sex_ratio_2020,Sex ratio (2020 census),171,168,98.25
+designated_city_ward_panel,population_2015_readjusted,Population 2015 readjusted,171,168,98.25
+designated_city_ward_panel,households_2015_readjusted,Households 2015 readjusted,171,168,98.25
+designated_city_ward_panel,population_change_2020_2025_pct,Population change (2020 census) (2025 census) pct,171,171,100.0
+designated_city_ward_panel,population_change_2015_2020_pct,Population change 2015 (2020 census) pct,171,168,98.25
+designated_city_ward_panel,population_change_2015_2025_pct,Population change 2015 (2025 census) pct,171,168,98.25
+designated_city_ward_panel,area_km2_2025,Area km2 (2025 census),171,171,100.0
+designated_city_ward_panel,population_density_per_km2_2025,Population density per km2 (2025 census),171,171,100.0
+designated_city_ward_panel,avg_household_size_general_2025,Avg household size general (2025 census),171,171,100.0
+designated_city_ward_panel,age_0_14_2025,Age 0 14 (2025 census),171,171,100.0
+designated_city_ward_panel,age_15_64_2025,Age 15 64 (2025 census),171,171,100.0
+designated_city_ward_panel,age_65_plus_2025,Age 65 plus (2025 census),171,171,100.0
+designated_city_ward_panel,age_75_plus_2025,Age 75 plus (2025 census),171,171,100.0
+designated_city_ward_panel,age_unknown_2025,Age unknown (2025 census),171,171,100.0
+designated_city_ward_panel,share_0_14_pct_2025,Share 0 14 pct (2025 census),171,171,100.0
+designated_city_ward_panel,share_15_64_pct_2025,Share 15 64 pct (2025 census),171,171,100.0
+designated_city_ward_panel,share_65_plus_pct_2025,Share 65 plus pct (2025 census),171,171,100.0
+designated_city_ward_panel,share_75_plus_pct_2025,Share 75 plus pct (2025 census),171,171,100.0
+designated_city_ward_panel,mean_age_2025,Mean age (2025 census),171,171,100.0
+designated_city_ward_panel,median_age_2025,Median age (2025 census),171,171,100.0
+designated_city_ward_panel,old_age_dependency_ratio_2025,Old age dependency ratio (2025 census),171,171,100.0
+designated_city_ward_panel,age_0_14_2020,Age 0 14 (2020 census),171,168,98.25
+designated_city_ward_panel,age_15_64_2020,Age 15 64 (2020 census),171,168,98.25
+designated_city_ward_panel,age_65_plus_2020,Age 65 plus (2020 census),171,168,98.25
+designated_city_ward_panel,age_75_plus_2020,Age 75 plus (2020 census),171,168,98.25
+designated_city_ward_panel,age_unknown_2020,Age unknown (2020 census),171,168,98.25
+designated_city_ward_panel,share_0_14_pct_2020,Share 0 14 pct (2020 census),171,168,98.25
+designated_city_ward_panel,share_15_64_pct_2020,Share 15 64 pct (2020 census),171,168,98.25
+designated_city_ward_panel,share_65_plus_pct_2020,Share 65 plus pct (2020 census),171,168,98.25
+designated_city_ward_panel,share_75_plus_pct_2020,Share 75 plus pct (2020 census),171,168,98.25
+designated_city_ward_panel,mean_age_2020,Mean age (2020 census),171,168,98.25
+designated_city_ward_panel,median_age_2020,Median age (2020 census),171,168,98.25
+designated_city_ward_panel,old_age_dependency_ratio_2020,Old age dependency ratio (2020 census),171,168,98.25
+designated_city_ward_panel,foreign_population_2025,Foreign population (2025 census),171,171,100.0
+designated_city_ward_panel,foreign_share_pct_2025,Foreign share pct (2025 census),171,171,100.0
+designated_city_ward_panel,japanese_population_2025,Japanese population (2025 census),171,171,100.0
+designated_city_ward_panel,foreign_population_2020,Foreign population (2020 census),171,168,98.25
+designated_city_ward_panel,foreign_share_pct_2020,Foreign share pct (2020 census),171,168,98.25
+designated_city_ward_panel,japanese_population_2020,Japanese population (2020 census),171,168,98.25
+designated_city_ward_panel,nationality_unknown_2025,Nationality unknown (2025 census),171,170,99.42
+designated_city_ward_panel,foreign_south_korea_north_korea_2025,Foreign south korea north korea (2025 census),171,171,100.0
+designated_city_ward_panel,foreign_china_2025,Foreign china (2025 census),171,171,100.0
+designated_city_ward_panel,foreign_philippines_2025,Foreign philippines (2025 census),171,171,100.0
+designated_city_ward_panel,foreign_thailand_2025,Foreign thailand (2025 census),171,171,100.0
+designated_city_ward_panel,foreign_indonesia_2025,Foreign indonesia (2025 census),171,171,100.0
+designated_city_ward_panel,foreign_vietnam_2025,Foreign vietnam (2025 census),171,171,100.0
+designated_city_ward_panel,foreign_india_2025,Foreign india (2025 census),171,167,97.66
+designated_city_ward_panel,foreign_nepal_2025,Foreign nepal (2025 census),171,171,100.0
+designated_city_ward_panel,foreign_myanmar_2025,Foreign myanmar (2025 census),171,171,100.0
+designated_city_ward_panel,foreign_united_states_2025,Foreign united states (2025 census),171,171,100.0
+designated_city_ward_panel,foreign_brazil_2025,Foreign brazil (2025 census),171,169,98.83
+designated_city_ward_panel,households_single_person_2025,Households single person (2025 census),171,171,100.0
+designated_city_ward_panel,households_elderly_single_65plus_2025,Households elderly single 65plus (2025 census),171,171,100.0
+designated_city_ward_panel,households_elderly_couple_2025,Households elderly couple (2025 census),171,171,100.0
+designated_city_ward_panel,households_couple_only_2025,Households couple only (2025 census),171,171,100.0
+designated_city_ward_panel,households_couple_with_children_2025,Households couple with children (2025 census),171,171,100.0
+designated_city_ward_panel,households_mother_child_u20_2025,Households mother child u20 (2025 census),171,171,100.0
+designated_city_ward_panel,households_three_generation_2025,Households three generation (2025 census),171,171,100.0
+designated_city_ward_panel,households_with_child_under_18_2025,Households with child under 18 (2025 census),171,171,100.0
+designated_city_ward_panel,households_with_child_under_6_2025,Households with child under 6 (2025 census),171,171,100.0
+designated_city_ward_panel,single_person_share_pct_2025,Single person share pct (2025 census),171,171,100.0
+designated_city_ward_panel,elderly_single_share_of_single_pct_2025,Elderly single share of single pct (2025 census),171,171,100.0
+designated_city_ward_panel,households_single_person_2020,Households single person (2020 census),171,168,98.25
+designated_city_ward_panel,households_elderly_single_65plus_2020,Households elderly single 65plus (2020 census),171,168,98.25
+designated_city_ward_panel,households_elderly_couple_2020,Households elderly couple (2020 census),171,0,0.0
+designated_city_ward_panel,households_couple_only_2020,Households couple only (2020 census),171,168,98.25
+designated_city_ward_panel,households_couple_with_children_2020,Households couple with children (2020 census),171,168,98.25
+designated_city_ward_panel,households_mother_child_u20_2020,Households mother child u20 (2020 census),171,0,0.0
+designated_city_ward_panel,households_three_generation_2020,Households three generation (2020 census),171,168,98.25
+designated_city_ward_panel,households_with_child_under_18_2020,Households with child under 18 (2020 census),171,168,98.25
+designated_city_ward_panel,households_with_child_under_6_2020,Households with child under 6 (2020 census),171,168,98.25
+designated_city_ward_panel,single_person_share_pct_2020,Single person share pct (2020 census),171,168,98.25
+designated_city_ward_panel,elderly_single_share_of_single_pct_2020,Elderly single share of single pct (2020 census),171,168,98.25
+designated_city_ward_panel,dwellings_total_2023,Dwellings total (2023 housing and land survey),171,168,98.25
+designated_city_ward_panel,vacant_dwellings_2023,Vacant dwellings (2023 housing and land survey),171,168,98.25
+designated_city_ward_panel,vacancy_rate_pct_2023,Vacancy rate pct (2023 housing and land survey),171,168,98.25
+designated_city_ward_panel,vacant_other_no_use_2023,Vacant other no use (2023 housing and land survey),171,168,98.25
+designated_city_ward_panel,vacant_for_rent_2023,Vacant for rent (2023 housing and land survey),171,168,98.25
+designated_city_ward_panel,vacant_for_sale_2023,Vacant for sale (2023 housing and land survey),171,168,98.25
+designated_city_ward_panel,vacant_second_home_2023,Vacant second home (2023 housing and land survey),171,155,90.64
+designated_city_ward_panel,vacant_dilapidated_2023,Vacant dilapidated (2023 housing and land survey),171,168,98.25
+designated_city_ward_panel,dilapidated_share_of_vacant_pct,Dilapidated share of vacant pct,171,168,98.25
+designated_city_ward_panel,vacant_dwellings_2018,Vacant dwellings 2018,171,168,98.25
+designated_city_ward_panel,michinoeki_station_count,Michinoeki station count,171,0,0.0
+designated_city_ward_panel,akiya_coverage_flag,"Whether 2023 vacancy columns are published for this area (housing survey publishes municipalities of 15,000+ people)",171,171,100.0
+designated_city_ward_panel,landprice_official_residential_median_jpy_m2_2026,Landprice official residential median jpy m2 (2026 land price),171,171,100.0
+designated_city_ward_panel,landprice_official_residential_points_2026,Landprice official residential points (2026 land price),171,171,100.0
+designated_city_ward_panel,landprice_official_commercial_median_jpy_m2_2026,Landprice official commercial median jpy m2 (2026 land price),171,169,98.83
+designated_city_ward_panel,landprice_official_commercial_points_2026,Landprice official commercial points (2026 land price),171,169,98.83
+designated_city_ward_panel,landprice_official_residential_yoy_median_pct_2026,Landprice official residential yoy median pct (2026 land price),171,171,100.0
+designated_city_ward_panel,landprice_prefectural_residential_median_jpy_m2_2026,Landprice prefectural residential median jpy m2 (2026 land price),171,171,100.0
+designated_city_ward_panel,landprice_prefectural_residential_points_2026,Landprice prefectural residential points (2026 land price),171,171,100.0
+designated_city_ward_panel,landprice_prefectural_commercial_median_jpy_m2_2026,Landprice prefectural commercial median jpy m2 (2026 land price),171,168,98.25
+designated_city_ward_panel,landprice_prefectural_commercial_points_2026,Landprice prefectural commercial points (2026 land price),171,168,98.25
+designated_city_ward_panel,landprice_prefectural_residential_yoy_median_pct_2026,Landprice prefectural residential yoy median pct (2026 land price),171,171,100.0
+designated_city_ward_panel,establishments_total_2021,Establishments total (2021 economic census),171,168,98.25
+designated_city_ward_panel,employees_total_2021,Employees total (2021 economic census),171,168,98.25
+designated_city_ward_panel,sales_million_jpy_2021,Sales million jpy (2021 economic census),171,0,0.0
+designated_city_ward_panel,establishments_sole_proprietor_2021,Establishments sole proprietor (2021 economic census),171,168,98.25
+designated_city_ward_panel,establishments_company_2021,Establishments company (2021 economic census),171,168,98.25
+designated_city_ward_panel,employees_per_1000_population_2021,Employees per 1000 population (2021 economic census),171,168,98.25
+designated_city_ward_panel,establishments_per_1000_population_2021,Establishments per 1000 population (2021 economic census),171,168,98.25
+designated_city_ward_panel,establishments_agriculture_forestry_fisheries_2021,Establishments agriculture forestry fisheries (2021 economic census),171,156,91.23
+designated_city_ward_panel,employees_agriculture_forestry_fisheries_2021,Employees agriculture forestry fisheries (2021 economic census),171,156,91.23
+designated_city_ward_panel,establishments_mining_quarrying_2021,Establishments mining quarrying (2021 economic census),171,41,23.98
+designated_city_ward_panel,employees_mining_quarrying_2021,Employees mining quarrying (2021 economic census),171,41,23.98
+designated_city_ward_panel,establishments_construction_2021,Establishments construction (2021 economic census),171,168,98.25
+designated_city_ward_panel,employees_construction_2021,Employees construction (2021 economic census),171,168,98.25
+designated_city_ward_panel,establishments_manufacturing_2021,Establishments manufacturing (2021 economic census),171,168,98.25
+designated_city_ward_panel,employees_manufacturing_2021,Employees manufacturing (2021 economic census),171,168,98.25
+designated_city_ward_panel,establishments_utilities_2021,Establishments utilities (2021 economic census),171,159,92.98
+designated_city_ward_panel,employees_utilities_2021,Employees utilities (2021 economic census),171,159,92.98
+designated_city_ward_panel,establishments_information_communications_2021,Establishments information communications (2021 economic census),171,168,98.25
+designated_city_ward_panel,employees_information_communications_2021,Employees information communications (2021 economic census),171,168,98.25
+designated_city_ward_panel,establishments_transport_postal_2021,Establishments transport postal (2021 economic census),171,168,98.25
+designated_city_ward_panel,employees_transport_postal_2021,Employees transport postal (2021 economic census),171,168,98.25
+designated_city_ward_panel,establishments_wholesale_retail_2021,Establishments wholesale retail (2021 economic census),171,168,98.25
+designated_city_ward_panel,employees_wholesale_retail_2021,Employees wholesale retail (2021 economic census),171,168,98.25
+designated_city_ward_panel,establishments_finance_insurance_2021,Establishments finance insurance (2021 economic census),171,168,98.25
+designated_city_ward_panel,employees_finance_insurance_2021,Employees finance insurance (2021 economic census),171,168,98.25
+designated_city_ward_panel,establishments_real_estate_rental_2021,Establishments real estate rental (2021 economic census),171,168,98.25
+designated_city_ward_panel,employees_real_estate_rental_2021,Employees real estate rental (2021 economic census),171,168,98.25
+designated_city_ward_panel,establishments_professional_technical_2021,Establishments professional technical (2021 economic census),171,168,98.25
+designated_city_ward_panel,employees_professional_technical_2021,Employees professional technical (2021 economic census),171,168,98.25
+designated_city_ward_panel,establishments_accommodation_food_2021,Establishments accommodation food (2021 economic census),171,168,98.25
+designated_city_ward_panel,employees_accommodation_food_2021,Employees accommodation food (2021 economic census),171,168,98.25
+designated_city_ward_panel,establishments_living_related_amusement_2021,Establishments living related amusement (2021 economic census),171,168,98.25
+designated_city_ward_panel,employees_living_related_amusement_2021,Employees living related amusement (2021 economic census),171,168,98.25
+designated_city_ward_panel,establishments_education_2021,Establishments education (2021 economic census),171,168,98.25
+designated_city_ward_panel,employees_education_2021,Employees education (2021 economic census),171,168,98.25
+designated_city_ward_panel,establishments_medical_welfare_2021,Establishments medical welfare (2021 economic census),171,168,98.25
+designated_city_ward_panel,employees_medical_welfare_2021,Employees medical welfare (2021 economic census),171,168,98.25
+designated_city_ward_panel,establishments_compound_services_2021,Establishments compound services (2021 economic census),171,168,98.25
+designated_city_ward_panel,employees_compound_services_2021,Employees compound services (2021 economic census),171,168,98.25
+designated_city_ward_panel,establishments_other_services_2021,Establishments other services (2021 economic census),171,168,98.25
+designated_city_ward_panel,employees_other_services_2021,Employees other services (2021 economic census),171,168,98.25
+designated_city_ward_panel,parent_city_code,Designated city this ward belongs to,171,171,100.0
+designated_city_ward_panel,parent_city_name_ja,Parent designated city (Japanese),171,171,100.0
+prefecture_panel,area_code,5-digit standard area code (JIS municipality code),47,47,100.0
+prefecture_panel,area_level,municipality / designated_city_ward / prefecture,47,47,100.0
+prefecture_panel,prefecture_code,2-digit prefecture code,47,47,100.0
+prefecture_panel,prefecture_name_en,Prefecture name (English),47,47,100.0
+prefecture_panel,name_ja,Municipality name (Japanese),47,47,100.0
+prefecture_panel,name_en,Municipality name (English/romaji),47,47,100.0
+prefecture_panel,name_en_source,"akiya_product = from Japan Akiya dataset; romaji_transliteration = Hepburn transliteration, not an official English name",47,47,100.0
+prefecture_panel,population_2025,Population (2025 census),47,47,100.0
+prefecture_panel,population_male_2025,Population male (2025 census),47,47,100.0
+prefecture_panel,population_female_2025,Population female (2025 census),47,47,100.0
+prefecture_panel,households_2025,Households (2025 census),47,47,100.0
+prefecture_panel,households_general_2025,Households general (2025 census),47,47,100.0
+prefecture_panel,sex_ratio_2025,Sex ratio (2025 census),47,47,100.0
+prefecture_panel,population_2020,Population (2020 census),47,47,100.0
+prefecture_panel,population_male_2020,Population male (2020 census),47,47,100.0
+prefecture_panel,population_female_2020,Population female (2020 census),47,47,100.0
+prefecture_panel,households_2020,Households (2020 census),47,47,100.0
+prefecture_panel,households_general_2020,Households general (2020 census),47,47,100.0
+prefecture_panel,sex_ratio_2020,Sex ratio (2020 census),47,47,100.0
+prefecture_panel,population_2015_readjusted,Population 2015 readjusted,47,47,100.0
+prefecture_panel,households_2015_readjusted,Households 2015 readjusted,47,47,100.0
+prefecture_panel,population_change_2020_2025_pct,Population change (2020 census) (2025 census) pct,47,47,100.0
+prefecture_panel,population_change_2015_2020_pct,Population change 2015 (2020 census) pct,47,47,100.0
+prefecture_panel,population_change_2015_2025_pct,Population change 2015 (2025 census) pct,47,47,100.0
+prefecture_panel,area_km2_2025,Area km2 (2025 census),47,47,100.0
+prefecture_panel,population_density_per_km2_2025,Population density per km2 (2025 census),47,47,100.0
+prefecture_panel,avg_household_size_general_2025,Avg household size general (2025 census),47,47,100.0
+prefecture_panel,age_0_14_2025,Age 0 14 (2025 census),47,47,100.0
+prefecture_panel,age_15_64_2025,Age 15 64 (2025 census),47,47,100.0
+prefecture_panel,age_65_plus_2025,Age 65 plus (2025 census),47,47,100.0
+prefecture_panel,age_75_plus_2025,Age 75 plus (2025 census),47,47,100.0
+prefecture_panel,age_unknown_2025,Age unknown (2025 census),47,47,100.0
+prefecture_panel,share_0_14_pct_2025,Share 0 14 pct (2025 census),47,47,100.0
+prefecture_panel,share_15_64_pct_2025,Share 15 64 pct (2025 census),47,47,100.0
+prefecture_panel,share_65_plus_pct_2025,Share 65 plus pct (2025 census),47,47,100.0
+prefecture_panel,share_75_plus_pct_2025,Share 75 plus pct (2025 census),47,47,100.0
+prefecture_panel,mean_age_2025,Mean age (2025 census),47,47,100.0
+prefecture_panel,median_age_2025,Median age (2025 census),47,47,100.0
+prefecture_panel,old_age_dependency_ratio_2025,Old age dependency ratio (2025 census),47,47,100.0
+prefecture_panel,age_0_14_2020,Age 0 14 (2020 census),47,47,100.0
+prefecture_panel,age_15_64_2020,Age 15 64 (2020 census),47,47,100.0
+prefecture_panel,age_65_plus_2020,Age 65 plus (2020 census),47,47,100.0
+prefecture_panel,age_75_plus_2020,Age 75 plus (2020 census),47,47,100.0
+prefecture_panel,age_unknown_2020,Age unknown (2020 census),47,47,100.0
+prefecture_panel,share_0_14_pct_2020,Share 0 14 pct (2020 census),47,47,100.0
+prefecture_panel,share_15_64_pct_2020,Share 15 64 pct (2020 census),47,47,100.0
+prefecture_panel,share_65_plus_pct_2020,Share 65 plus pct (2020 census),47,47,100.0
+prefecture_panel,share_75_plus_pct_2020,Share 75 plus pct (2020 census),47,47,100.0
+prefecture_panel,mean_age_2020,Mean age (2020 census),47,47,100.0
+prefecture_panel,median_age_2020,Median age (2020 census),47,47,100.0
+prefecture_panel,old_age_dependency_ratio_2020,Old age dependency ratio (2020 census),47,47,100.0
+prefecture_panel,foreign_population_2025,Foreign population (2025 census),47,47,100.0
+prefecture_panel,foreign_share_pct_2025,Foreign share pct (2025 census),47,47,100.0
+prefecture_panel,japanese_population_2025,Japanese population (2025 census),47,47,100.0
+prefecture_panel,foreign_population_2020,Foreign population (2020 census),47,47,100.0
+prefecture_panel,foreign_share_pct_2020,Foreign share pct (2020 census),47,47,100.0
+prefecture_panel,japanese_population_2020,Japanese population (2020 census),47,47,100.0
+prefecture_panel,nationality_unknown_2025,Nationality unknown (2025 census),47,47,100.0
+prefecture_panel,foreign_south_korea_north_korea_2025,Foreign south korea north korea (2025 census),47,47,100.0
+prefecture_panel,foreign_china_2025,Foreign china (2025 census),47,47,100.0
+prefecture_panel,foreign_philippines_2025,Foreign philippines (2025 census),47,47,100.0
+prefecture_panel,foreign_thailand_2025,Foreign thailand (2025 census),47,47,100.0
+prefecture_panel,foreign_indonesia_2025,Foreign indonesia (2025 census),47,47,100.0
+prefecture_panel,foreign_vietnam_2025,Foreign vietnam (2025 census),47,47,100.0
+prefecture_panel,foreign_india_2025,Foreign india (2025 census),47,47,100.0
+prefecture_panel,foreign_nepal_2025,Foreign nepal (2025 census),47,47,100.0
+prefecture_panel,foreign_myanmar_2025,Foreign myanmar (2025 census),47,47,100.0
+prefecture_panel,foreign_united_states_2025,Foreign united states (2025 census),47,47,100.0
+prefecture_panel,foreign_brazil_2025,Foreign brazil (2025 census),47,47,100.0
+prefecture_panel,households_single_person_2025,Households single person (2025 census),47,47,100.0
+prefecture_panel,households_elderly_single_65plus_2025,Households elderly single 65plus (2025 census),47,47,100.0
+prefecture_panel,households_elderly_couple_2025,Households elderly couple (2025 census),47,47,100.0
+prefecture_panel,households_couple_only_2025,Households couple only (2025 census),47,47,100.0
+prefecture_panel,households_couple_with_children_2025,Households couple with children (2025 census),47,47,100.0
+prefecture_panel,households_mother_child_u20_2025,Households mother child u20 (2025 census),47,47,100.0
+prefecture_panel,households_three_generation_2025,Households three generation (2025 census),47,47,100.0
+prefecture_panel,households_with_child_under_18_2025,Households with child under 18 (2025 census),47,47,100.0
+prefecture_panel,households_with_child_under_6_2025,Households with child under 6 (2025 census),47,47,100.0
+prefecture_panel,single_person_share_pct_2025,Single person share pct (2025 census),47,47,100.0
+prefecture_panel,elderly_single_share_of_single_pct_2025,Elderly single share of single pct (2025 census),47,47,100.0
+prefecture_panel,households_single_person_2020,Households single person (2020 census),47,47,100.0
+prefecture_panel,households_elderly_single_65plus_2020,Households elderly single 65plus (2020 census),47,47,100.0
+prefecture_panel,households_elderly_couple_2020,Households elderly couple (2020 census),47,0,0.0
+prefecture_panel,households_couple_only_2020,Households couple only (2020 census),47,47,100.0
+prefecture_panel,households_couple_with_children_2020,Households couple with children (2020 census),47,47,100.0
+prefecture_panel,households_mother_child_u20_2020,Households mother child u20 (2020 census),47,0,0.0
+prefecture_panel,households_three_generation_2020,Households three generation (2020 census),47,47,100.0
+prefecture_panel,households_with_child_under_18_2020,Households with child under 18 (2020 census),47,47,100.0
+prefecture_panel,households_with_child_under_6_2020,Households with child under 6 (2020 census),47,47,100.0
+prefecture_panel,single_person_share_pct_2020,Single person share pct (2020 census),47,47,100.0
+prefecture_panel,elderly_single_share_of_single_pct_2020,Elderly single share of single pct (2020 census),47,47,100.0
+prefecture_panel,dwellings_total_2023,Dwellings total (2023 housing and land survey),47,47,100.0
+prefecture_panel,vacant_dwellings_2023,Vacant dwellings (2023 housing and land survey),47,47,100.0
+prefecture_panel,vacancy_rate_pct_2023,Vacancy rate pct (2023 housing and land survey),47,47,100.0
+prefecture_panel,vacant_for_sale_2023,Vacant for sale (2023 housing and land survey),47,47,100.0
+prefecture_panel,vacant_for_rent_2023,Vacant for rent (2023 housing and land survey),47,47,100.0
+prefecture_panel,vacant_second_home_2023,Vacant second home (2023 housing and land survey),47,47,100.0
+prefecture_panel,vacant_other_no_use_2023,Vacant other no use (2023 housing and land survey),47,47,100.0
+prefecture_panel,vacant_dilapidated_2023,Vacant dilapidated (2023 housing and land survey),47,47,100.0
+prefecture_panel,michinoeki_station_count,Michinoeki station count,47,47,100.0
+prefecture_panel,closed_schools_total_fy2004_2023,Closed schools total fy2004 (2023 housing and land survey),47,47,100.0
+prefecture_panel,akiya_coverage_flag,"Whether 2023 vacancy columns are published for this area (housing survey publishes municipalities of 15,000+ people)",47,47,100.0
+prefecture_panel,landprice_official_residential_median_jpy_m2_2026,Landprice official residential median jpy m2 (2026 land price),47,47,100.0
+prefecture_panel,landprice_official_residential_points_2026,Landprice official residential points (2026 land price),47,47,100.0
+prefecture_panel,landprice_official_commercial_median_jpy_m2_2026,Landprice official commercial median jpy m2 (2026 land price),47,47,100.0
+prefecture_panel,landprice_official_commercial_points_2026,Landprice official commercial points (2026 land price),47,47,100.0
+prefecture_panel,landprice_official_residential_yoy_median_pct_2026,Landprice official residential yoy median pct (2026 land price),47,47,100.0
+prefecture_panel,landprice_prefectural_residential_median_jpy_m2_2026,Landprice prefectural residential median jpy m2 (2026 land price),47,47,100.0
+prefecture_panel,landprice_prefectural_residential_points_2026,Landprice prefectural residential points (2026 land price),47,47,100.0
+prefecture_panel,landprice_prefectural_commercial_median_jpy_m2_2026,Landprice prefectural commercial median jpy m2 (2026 land price),47,47,100.0
+prefecture_panel,landprice_prefectural_commercial_points_2026,Landprice prefectural commercial points (2026 land price),47,47,100.0
+prefecture_panel,landprice_prefectural_residential_yoy_median_pct_2026,Landprice prefectural residential yoy median pct (2026 land price),47,47,100.0
+prefecture_panel,establishments_total_2021,Establishments total (2021 economic census),47,47,100.0
+prefecture_panel,employees_total_2021,Employees total (2021 economic census),47,47,100.0
+prefecture_panel,sales_million_jpy_2021,Sales million jpy (2021 economic census),47,0,0.0
+prefecture_panel,establishments_sole_proprietor_2021,Establishments sole proprietor (2021 economic census),47,47,100.0
+prefecture_panel,establishments_company_2021,Establishments company (2021 economic census),47,47,100.0
+prefecture_panel,employees_per_1000_population_2021,Employees per 1000 population (2021 economic census),47,47,100.0
+prefecture_panel,establishments_per_1000_population_2021,Establishments per 1000 population (2021 economic census),47,47,100.0
+prefecture_panel,establishments_agriculture_forestry_fisheries_2021,Establishments agriculture forestry fisheries (2021 economic census),47,47,100.0
+prefecture_panel,employees_agriculture_forestry_fisheries_2021,Employees agriculture forestry fisheries (2021 economic census),47,47,100.0
+prefecture_panel,establishments_mining_quarrying_2021,Establishments mining quarrying (2021 economic census),47,47,100.0
+prefecture_panel,employees_mining_quarrying_2021,Employees mining quarrying (2021 economic census),47,47,100.0
+prefecture_panel,establishments_construction_2021,Establishments construction (2021 economic census),47,47,100.0
+prefecture_panel,employees_construction_2021,Employees construction (2021 economic census),47,47,100.0
+prefecture_panel,establishments_manufacturing_2021,Establishments manufacturing (2021 economic census),47,47,100.0
+prefecture_panel,employees_manufacturing_2021,Employees manufacturing (2021 economic census),47,47,100.0
+prefecture_panel,establishments_utilities_2021,Establishments utilities (2021 economic census),47,47,100.0
+prefecture_panel,employees_utilities_2021,Employees utilities (2021 economic census),47,47,100.0
+prefecture_panel,establishments_information_communications_2021,Establishments information communications (2021 economic census),47,47,100.0
+prefecture_panel,employees_information_communications_2021,Employees information communications (2021 economic census),47,47,100.0
+prefecture_panel,establishments_transport_postal_2021,Establishments transport postal (2021 economic census),47,47,100.0
+prefecture_panel,employees_transport_postal_2021,Employees transport postal (2021 economic census),47,47,100.0
+prefecture_panel,establishments_wholesale_retail_2021,Establishments wholesale retail (2021 economic census),47,47,100.0
+prefecture_panel,employees_wholesale_retail_2021,Employees wholesale retail (2021 economic census),47,47,100.0
+prefecture_panel,establishments_finance_insurance_2021,Establishments finance insurance (2021 economic census),47,47,100.0
+prefecture_panel,employees_finance_insurance_2021,Employees finance insurance (2021 economic census),47,47,100.0
+prefecture_panel,establishments_real_estate_rental_2021,Establishments real estate rental (2021 economic census),47,47,100.0
+prefecture_panel,employees_real_estate_rental_2021,Employees real estate rental (2021 economic census),47,47,100.0
+prefecture_panel,establishments_professional_technical_2021,Establishments professional technical (2021 economic census),47,47,100.0
+prefecture_panel,employees_professional_technical_2021,Employees professional technical (2021 economic census),47,47,100.0
+prefecture_panel,establishments_accommodation_food_2021,Establishments accommodation food (2021 economic census),47,47,100.0
+prefecture_panel,employees_accommodation_food_2021,Employees accommodation food (2021 economic census),47,47,100.0
+prefecture_panel,establishments_living_related_amusement_2021,Establishments living related amusement (2021 economic census),47,47,100.0
+prefecture_panel,employees_living_related_amusement_2021,Employees living related amusement (2021 economic census),47,47,100.0
+prefecture_panel,establishments_education_2021,Establishments education (2021 economic census),47,47,100.0
+prefecture_panel,employees_education_2021,Employees education (2021 economic census),47,47,100.0
+prefecture_panel,establishments_medical_welfare_2021,Establishments medical welfare (2021 economic census),47,47,100.0
+prefecture_panel,employees_medical_welfare_2021,Employees medical welfare (2021 economic census),47,47,100.0
+prefecture_panel,establishments_compound_services_2021,Establishments compound services (2021 economic census),47,47,100.0
+prefecture_panel,employees_compound_services_2021,Employees compound services (2021 economic census),47,47,100.0
+prefecture_panel,establishments_other_services_2021,Establishments other services (2021 economic census),47,47,100.0
+prefecture_panel,employees_other_services_2021,Employees other services (2021 economic census),47,47,100.0
+age_5yr_long,area_code,5-digit standard area code (JIS municipality code),86130,86130,100.0
+age_5yr_long,year,Year,86130,86130,100.0
+age_5yr_long,age_group,Age group,86130,86130,100.0
+age_5yr_long,population,Population,86130,85567,99.35
+industry_long,area_code,5-digit standard area code (JIS municipality code),33303,33303,100.0
+industry_long,industry_major_group_en,Industry major group en,33303,33303,100.0
+industry_long,industry_major_group_ja,Industry major group ja,33303,33303,100.0
+industry_long,establishments_2021,Establishments (2021 economic census),33303,30853,92.64
+industry_long,employees_2021,Employees (2021 economic census),33303,30823,92.55
+nationality_long,area_code,5-digit standard area code (JIS municipality code),47016,47016,100.0
+nationality_long,year,Year,47016,47016,100.0
+nationality_long,nationality_en,Nationality en,47016,47016,100.0
+nationality_long,population,Population,47016,32626,69.39
